@@ -1,5 +1,5 @@
 This function decreases stock of the item if it was purchased.
-If the item is not available, the function raises `EXEPTION `
+If the item is not available, the function raises `EXEPTION`
 ```sql
 CREATE FUNCTION public.change_stock() RETURNS trigger
     LANGUAGE plpgsql
