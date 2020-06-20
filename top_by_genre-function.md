@@ -1,5 +1,9 @@
-**The function uses any number of text parameters.**
-
+**The function uses any number of text parameters.**\
+Usage:
+```sql
+select * from top_by_genre('Horror', 'Science', 'Drama')
+```
+\
 First, it searches for all geners that match all tags from parameters.
 Cardinality is used, as count does not work with lists. 
 Cardinality is valid for this situation, as the input is only intended to be 1d array.
@@ -9,7 +13,7 @@ select comic_id from genre where genre = ANY($1)
 GROUP BY comic_id
 HAVING count(*) = cardinality($1)
 ```
-
+\
 Then we simply combine table from the previous query and return the comics ordered by rating.
 Here is the full function.
 ```sql
