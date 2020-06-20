@@ -1,5 +1,5 @@
 Selects top comics by decade.\
-To get the decade we use `extract(decade)` method
+To get the decade we use `extract(decade)` method.\
 This code can also be found [here](https://github.com/ksnikiforov/psql-db/blob/master/useful_queries/top_comics_by_decade.sql).
 
 ```sql
