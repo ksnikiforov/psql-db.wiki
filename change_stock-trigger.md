@@ -1,5 +1,6 @@
-This function decreases stock of the item if it was purchased.
-If the item is not available, the function raises `EXEPTION`
+This function decreases stock of the item if it was purchased.\
+If the item is not available, the function raises `EXEPTION`\
+There is an opposite function that reverts this change if the order was cancelled - [status_update](https://github.com/ksnikiforov/psql-db/wiki/status_update-trigger).
 ```sql
 CREATE FUNCTION public.change_stock() RETURNS trigger
     LANGUAGE plpgsql
