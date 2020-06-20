@@ -1,3 +1,8 @@
+Usage:
+```sql
+select * from rating_recalculation()
+```
+
 Recalculates rating in the `comic_book` table using data from `reviews` table.\
 Simply takes average rating for each book and sets the `rating` column in table `comic_book` to it.
 ```sql
